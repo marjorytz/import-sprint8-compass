@@ -7,7 +7,7 @@
 **O que é Docker?** <br>
 É um software que fornece containers virtuais que empacota a sua aplicação e suas dependências para dentro de um container. A partir desse momento, o container se torna portável para você utilizar em qualquer lugar.
 
-#### Vídeo - Construindo uma pipeline de testes de carga com o k6 na plataforma Azure DevOps
+---
 
 #### Site - Docker: Do Zero a Marinheiro
 A ideia dos containers no mundo da tecnologia parte da mesma ideia e utilidade dos containers de carga no mundo real: **Padronizar, isolar e transportar.**
@@ -22,6 +22,8 @@ Portabilidade, padronização e leveza.
 
 **Imagens**<br>
 Outro conceito importante ao tratar de containers são as imagens. Sendo o container um processo isolado, a imagem é o que dá a esse processo seu sistema de arquivos.
+
+---
 
 #### Site - O que é CI/CD? Onde eu uso isso?
 **Integração contínua**<br>
