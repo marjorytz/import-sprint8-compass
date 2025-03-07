@@ -6,32 +6,36 @@ const base_uri = testConfig.environment.hml.url;
 const baseRest = new BaseRest(base_uri);
 const baseChecks = new BaseChecks();
 
-//export const options = testConfig.options.fumaca;
+// export const options = testConfig.options.resistencia;
 
 // export function handleSummary(data) {
 //     return {
-//         "POST_TesteSmoke.html": htmlReport(data),
+//         "GET_Soak.html": htmlReport(data),
 //     };
-// }  
+// } 
+
+export function setup() {
+    const moviePayload = moviesData();
+
+    const postRes = baseRest.post(ENDPOINTS.MOVIES_ENDPOINT, moviePayload);
+    baseChecks.checkStatusCode(postRes, 201);
+};
 
 export default function () {
-    const movies = moviesData();
+    const getRes = baseRest.get(ENDPOINTS.MOVIES_ENDPOINT);
 
-    const postRes = baseRest.post(ENDPOINTS.MOVIES_ENDPOINT, movies);
-
-    baseChecks.checkStatusCode(postRes, 201);
-    baseChecks.checkResponseTime(postRes, 200);
-    // baseChecks.checkResponseNotEmpty(postRes);
-
-    sleep(1);
-}
+    baseChecks.checkStatusCode(getRes, 200);
+    baseChecks.checkResponseNotEmpty(getRes);
+    baseChecks.checkResponseSize(getRes, 5000);
+    baseChecks.checkResponseTime(getRes, 100);
+};
 
 export function teardown() {
     // Requisição GET
-    const getUsers = baseRest.get(ENDPOINTS.MOVIES_ENDPOINT);
-    baseChecks.checkStatusCode(getUsers, 200);
+    const getMovies = baseRest.get(ENDPOINTS.MOVIES_ENDPOINT);
+    baseChecks.checkStatusCode(getMovies, 200);
 
-    const movies = getUsers.json();
+    const movies = getMovies.json();
     movies.forEach(movie => {
         const movieId = movie._id;
 
