@@ -24,4 +24,10 @@ export class BaseChecks {
             'Resposta não vazia': (r) => r.body.length > 0,
         });
     }
+
+    checkRequestsPerSecond(currentRate, expectedRate) {
+        check(this.requestRate, {
+            'Taxa de requisições por segundo válida': () => currentRate >= expectedRate,
+        });
+    }
 }
