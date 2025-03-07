@@ -1,0 +1,704 @@
+{
+  "tickets": [
+    {
+      "movieId": "6e903bed-b5f6-4c6e-9b8c-67ecb0ae7288",
+      "userId": "bae1cb57-b569-43c3-839c-bff70bbd6399",
+      "seatNumber": 44,
+      "price": 43.69972613345285,
+      "showtime": "2025-03-25T06:17:09.574Z"
+    },
+    {
+      "movieId": "e988abd5-dd5e-48c5-a754-9119430dd52a",
+      "userId": "448bde38-bd23-41b9-afe5-00bf7e7e44fc",
+      "seatNumber": 25,
+      "price": 46.276294207832585,
+      "showtime": "2025-04-13T03:03:03.079Z"
+    },
+    {
+      "movieId": "491c2f26-fa5d-4d6b-a32c-17e9414b1270",
+      "userId": "8cc9e5df-5195-47e1-8c19-582a67fb6914",
+      "seatNumber": 56,
+      "price": 33.006534719612944,
+      "showtime": "2025-03-16T23:57:42.195Z"
+    },
+    {
+      "movieId": "7f2e8c13-8b85-4f8e-999f-0e952a95327e",
+      "userId": "bd3977e9-ff3c-4732-ad7e-1cbe27aacb30",
+      "seatNumber": 6,
+      "price": 52.21826175991487,
+      "showtime": "2025-05-03T22:12:07.176Z"
+    },
+    {
+      "movieId": "d5d130ec-bca3-4759-bf74-5ef2dba1caec",
+      "userId": "296a70fa-00b7-42ff-9242-e63181f598a0",
+      "seatNumber": 40,
+      "price": 47.66552285910953,
+      "showtime": "2025-03-16T08:05:43.665Z"
+    },
+    {
+      "movieId": "58531b25-bc6d-43f9-bbc0-b40faf399aa1",
+      "userId": "c5210501-b4db-4d32-87c3-314d34ef4b3c",
+      "seatNumber": 1,
+      "price": 50.556225692031006,
+      "showtime": "2025-04-14T13:01:59.419Z"
+    },
+    {
+      "movieId": "1e4bec31-5afe-4dd3-97b8-22b9e3e0dafb",
+      "userId": "7166c7d8-6763-48cd-ab14-0d75e094b9fc",
+      "seatNumber": 40,
+      "price": 20.925130399126864,
+      "showtime": "2025-05-03T17:20:23.359Z"
+    },
+    {
+      "movieId": "b5b92440-7f9b-4bc5-8914-979a30530537",
+      "userId": "d314d3bf-f391-46fd-b454-6e55e7fed41d",
+      "seatNumber": 56,
+      "price": 13.077566373247311,
+      "showtime": "2025-03-27T11:05:09.328Z"
+    },
+    {
+      "movieId": "24e01a03-0063-4def-a3b3-62ea0ea487ff",
+      "userId": "30112912-f8bd-479c-a66d-2cb342d49069",
+      "seatNumber": 28,
+      "price": 5.755443586231545,
+      "showtime": "2025-04-30T07:36:54.716Z"
+    },
+    {
+      "movieId": "55d0b1c7-3533-45c6-adf2-92eac593f1de",
+      "userId": "49deac9c-4ac5-485b-887c-013e14d65f87",
+      "seatNumber": 13,
+      "price": 6.24772706091994,
+      "showtime": "2025-03-11T06:48:14.259Z"
+    },
+    {
+      "movieId": "31c304e6-dccd-4767-bbdd-0447820497a9",
+      "userId": "154dc0cb-3687-4343-a902-4506e2b23ae4",
+      "seatNumber": 4,
+      "price": 19.181483918100827,
+      "showtime": "2025-03-10T06:50:55.466Z"
+    },
+    {
+      "movieId": "64c66c51-9df7-4ad8-8e2d-f5be59a1c7cf",
+      "userId": "d554e2c4-8e45-4fc0-aade-d8aca62227d4",
+      "seatNumber": 10,
+      "price": 18.647076495132815,
+      "showtime": "2025-04-16T00:04:28.895Z"
+    },
+    {
+      "movieId": "b752ede9-bada-4ed0-8fc5-8353a0682109",
+      "userId": "c666e62b-988c-468a-b4b6-0b06190276c9",
+      "seatNumber": 4,
+      "price": 20.35355720644962,
+      "showtime": "2025-04-14T05:24:36.388Z"
+    },
+    {
+      "movieId": "3762356f-0421-4fbf-a48c-8c402a01bc85",
+      "userId": "b10f75a2-e275-4eb2-82ef-178087009335",
+      "seatNumber": 31,
+      "price": 5.407364691326304,
+      "showtime": "2025-04-26T04:39:09.227Z"
+    },
+    {
+      "movieId": "49d7db00-6020-408f-89ae-1e2270cd425d",
+      "userId": "dcaf0db0-fa4b-4388-9c00-72164bf72878",
+      "seatNumber": 21,
+      "price": 21.68678823843608,
+      "showtime": "2025-05-06T12:16:58.331Z"
+    },
+    {
+      "movieId": "7e357d05-e343-4ed8-9927-5b2ca82cbe9a",
+      "userId": "7ef20e45-12a1-47f3-aacb-9364c4276003",
+      "seatNumber": 14,
+      "price": 20.171762217178095,
+      "showtime": "2025-04-09T18:24:19.805Z"
+    },
+    {
+      "movieId": "c3f21d46-858d-4e2b-abc4-c8dd91295722",
+      "userId": "1053237c-4c8e-45c6-b9f4-56842cc8a759",
+      "seatNumber": 13,
+      "price": 11.546638399207113,
+      "showtime": "2025-04-19T03:53:56.830Z"
+    },
+    {
+      "movieId": "e6bdbdf1-8590-4150-b2dc-5b7983e52e91",
+      "userId": "5ec935af-4ac0-4ba9-8699-b08d78b33f4d",
+      "seatNumber": 44,
+      "price": 45.709722902760795,
+      "showtime": "2025-03-17T21:58:45.599Z"
+    },
+    {
+      "movieId": "ca1cb0fa-de8e-4221-ab7a-8ce624ce5305",
+      "userId": "15e1f360-9641-49ae-9d66-a8b682cc5839",
+      "seatNumber": 38,
+      "price": 53.25534345099016,
+      "showtime": "2025-03-25T23:40:31.138Z"
+    },
+    {
+      "movieId": "c30f3d6d-707b-4367-866e-7be022432eb4",
+      "userId": "11923bbd-cf6e-44af-a510-d04e0365c1d6",
+      "seatNumber": 25,
+      "price": 31.29001423614105,
+      "showtime": "2025-04-28T15:10:38.248Z"
+    },
+    {
+      "movieId": "8fa9f15a-e86a-4374-8ca7-b9e0a270d9da",
+      "userId": "4a86a97f-bd20-47ea-85fa-8d9f6bb4f8d8",
+      "seatNumber": 6,
+      "price": 42.892773599855516,
+      "showtime": "2025-04-19T13:23:36.689Z"
+    },
+    {
+      "movieId": "00bda8f5-fb8e-4261-8627-9225ba662f5c",
+      "userId": "881bb16d-61e5-41c1-a451-c6f13ea55cb0",
+      "seatNumber": 20,
+      "price": 41.41796890452998,
+      "showtime": "2025-03-30T10:31:51.284Z"
+    },
+    {
+      "movieId": "ccf6f0c1-8939-4d05-bc83-34366f3a8932",
+      "userId": "b46609bd-173f-49fb-81db-be27690d240d",
+      "seatNumber": 13,
+      "price": 30.471443010041206,
+      "showtime": "2025-04-06T13:07:34.586Z"
+    },
+    {
+      "movieId": "7339d43c-863e-4302-a5d6-1efcf706cc8b",
+      "userId": "dc912165-bf6e-4065-877d-aa33b82fa9d5",
+      "seatNumber": 8,
+      "price": 38.84162343106387,
+      "showtime": "2025-03-14T14:44:08.273Z"
+    },
+    {
+      "movieId": "e3b82e5e-dd2e-4768-9c02-a3cfcc7c227d",
+      "userId": "c1a536fc-07d7-4a94-823d-8d4b2e23dfcc",
+      "seatNumber": 9,
+      "price": 46.769230000494865,
+      "showtime": "2025-03-24T17:40:18.171Z"
+    },
+    {
+      "movieId": "aba92a52-6040-4c48-a0c9-97f1b8ea4859",
+      "userId": "eae74aea-2bc5-4265-a01f-004602267723",
+      "seatNumber": 7,
+      "price": 57.18673915966609,
+      "showtime": "2025-03-15T14:01:22.464Z"
+    },
+    {
+      "movieId": "73eff92d-1f47-49a9-ac94-7f388f6f3d30",
+      "userId": "fee41e13-dbd8-4a18-9e9e-a78e35699ae7",
+      "seatNumber": 47,
+      "price": 35.27074631181546,
+      "showtime": "2025-04-07T05:03:58.589Z"
+    },
+    {
+      "movieId": "a1be4b47-e214-48c2-a888-c93fbe4b38b7",
+      "userId": "6208b1fd-ba62-4d99-b8ab-94454d76f761",
+      "seatNumber": 1,
+      "price": 35.722973268729035,
+      "showtime": "2025-04-21T07:01:29.887Z"
+    },
+    {
+      "movieId": "e51b84b3-aa71-4cf0-a38a-c70eea99dc1a",
+      "userId": "f3c3e0d5-8b3f-4f4c-8190-dbde8dd96991",
+      "seatNumber": 48,
+      "price": 44.5604001978039,
+      "showtime": "2025-04-19T13:28:28.621Z"
+    },
+    {
+      "movieId": "aa0be7a3-15d9-48a1-bfd7-96e03ab9d094",
+      "userId": "3e5127da-e027-4d10-9d9d-b2c104df6f93",
+      "seatNumber": 57,
+      "price": 9.918181216938521,
+      "showtime": "2025-04-13T22:05:50.246Z"
+    },
+    {
+      "movieId": "c85ec8b1-325c-46f9-bb8b-50ceb030a7ce",
+      "userId": "df74a80a-b696-466c-85b7-1cb513b3bc34",
+      "seatNumber": 38,
+      "price": 13.610811267881507,
+      "showtime": "2025-03-08T00:28:09.495Z"
+    },
+    {
+      "movieId": "48691e19-8708-462b-a0e9-9b1c1b4235f4",
+      "userId": "6f48d030-52b1-43ae-bde3-0142c7ea6f17",
+      "seatNumber": 2,
+      "price": 41.5796738311243,
+      "showtime": "2025-04-17T03:43:29.345Z"
+    },
+    {
+      "movieId": "447a8a1a-27dc-4a3d-adcc-7e1f461d7e36",
+      "userId": "559cd581-5bd3-4deb-b113-0d21c2bc24d2",
+      "seatNumber": 5,
+      "price": 33.297025733709944,
+      "showtime": "2025-04-13T02:16:02.845Z"
+    },
+    {
+      "movieId": "8ad81122-f5d3-4319-bed1-c06adc00fbac",
+      "userId": "7ea2c6f5-5dae-4784-8eeb-3693d6916a93",
+      "seatNumber": 26,
+      "price": 47.02056366861792,
+      "showtime": "2025-03-29T19:25:28.560Z"
+    },
+    {
+      "movieId": "02175787-d7d2-4a46-87cc-f2109570acbe",
+      "userId": "95d92df5-71fb-4dda-82ea-edc8056bc88d",
+      "seatNumber": 9,
+      "price": 17.347902433375694,
+      "showtime": "2025-03-26T20:23:56.106Z"
+    },
+    {
+      "movieId": "d41ea2af-9d30-4284-9818-f371e03a793b",
+      "userId": "4d3e5ff5-a089-4993-aa4c-a3789a4c48bb",
+      "seatNumber": 24,
+      "price": 59.77071542629479,
+      "showtime": "2025-05-06T08:02:11.992Z"
+    },
+    {
+      "movieId": "ff873a3d-3b34-4bcb-90ff-2e072abed1e2",
+      "userId": "2ebb2426-4551-4d88-9323-cda078667895",
+      "seatNumber": 48,
+      "price": 55.38500044779518,
+      "showtime": "2025-04-20T02:25:57.534Z"
+    },
+    {
+      "movieId": "6392b826-ff4e-4d30-bd55-a3d57d3c4bac",
+      "userId": "c9c848ea-4657-4ea3-8b5b-db7607f3574b",
+      "seatNumber": 43,
+      "price": 24.77140365292078,
+      "showtime": "2025-04-11T17:39:35.249Z"
+    },
+    {
+      "movieId": "8dab2884-8fea-4408-8d0f-30a2a63a935f",
+      "userId": "ff5c00ad-8db7-4898-9c10-6637af53a0ac",
+      "seatNumber": 48,
+      "price": 48.31498374181261,
+      "showtime": "2025-03-31T15:39:35.632Z"
+    },
+    {
+      "movieId": "338223e3-274d-4083-8657-fd97bbccda12",
+      "userId": "f90daef4-cfef-4250-b20e-e45d9985b267",
+      "seatNumber": 44,
+      "price": 43.72042122687995,
+      "showtime": "2025-03-18T16:57:22.605Z"
+    },
+    {
+      "movieId": "51cca295-8afc-4857-8e8d-343e145d6468",
+      "userId": "ba772cff-e940-4da6-b4e7-0d5a6b471a79",
+      "seatNumber": 52,
+      "price": 44.48668977751946,
+      "showtime": "2025-03-09T02:59:45.849Z"
+    },
+    {
+      "movieId": "28ce87f6-8fcd-4d17-8ef4-c86026a4042b",
+      "userId": "1387403e-88c9-40d7-a219-6ad9912766e1",
+      "seatNumber": 25,
+      "price": 42.76091905270203,
+      "showtime": "2025-04-03T20:44:18.921Z"
+    },
+    {
+      "movieId": "4550ba51-64da-4fa1-a366-80d39ae784fc",
+      "userId": "92b4067b-484b-42e8-99f8-03f2bda10cc0",
+      "seatNumber": 51,
+      "price": 25.32006799694947,
+      "showtime": "2025-04-28T21:01:08.713Z"
+    },
+    {
+      "movieId": "5aed9b2b-b903-4da1-a750-b316c1ca2e65",
+      "userId": "5e9ce2b0-7b12-48c7-9bbe-7f2c31c85afc",
+      "seatNumber": 43,
+      "price": 14.052533812815808,
+      "showtime": "2025-04-06T16:59:03.106Z"
+    },
+    {
+      "movieId": "d1eb476f-ffd7-40e7-a8ac-358b82b75360",
+      "userId": "67906834-db81-44fd-aa18-f65a4378629a",
+      "seatNumber": 37,
+      "price": 30.311201269047718,
+      "showtime": "2025-04-27T01:37:25.770Z"
+    },
+    {
+      "movieId": "1791ac1a-450d-4efd-8f6c-475c84a4b568",
+      "userId": "98e93650-1fa4-4bc2-bdcc-ff542d14b19d",
+      "seatNumber": 4,
+      "price": 5.126103355169496,
+      "showtime": "2025-04-21T14:10:59.211Z"
+    },
+    {
+      "movieId": "d7e372b8-d868-49b3-9dfd-4fbbe7cdbeb9",
+      "userId": "a1725520-2db3-4a91-8623-8f04de4e9aa0",
+      "seatNumber": 33,
+      "price": 21.546843177531134,
+      "showtime": "2025-03-31T15:52:16.556Z"
+    },
+    {
+      "movieId": "8bef1997-ab17-4e7f-8e59-dbe87e5a0606",
+      "userId": "d409dd02-eee4-4e0b-a633-b73a71d3ea8f",
+      "seatNumber": 55,
+      "price": 2.5930837462262732,
+      "showtime": "2025-03-26T05:40:19.126Z"
+    },
+    {
+      "movieId": "47043fae-1153-45ac-8898-1366252f5ab2",
+      "userId": "fa5d4627-c020-4305-a438-f61363a4050b",
+      "seatNumber": 43,
+      "price": 48.37731818457909,
+      "showtime": "2025-04-07T16:45:52.123Z"
+    },
+    {
+      "movieId": "28ba4341-f67e-46cc-99c1-9de243fafa41",
+      "userId": "2a2dd778-87ef-4652-9d77-f3de390da14f",
+      "seatNumber": 4,
+      "price": 35.54899500475781,
+      "showtime": "2025-03-13T21:29:04.363Z"
+    },
+    {
+      "movieId": "c21660da-373a-4295-b33b-e6a4ff428cdc",
+      "userId": "a5e6284d-d45c-4855-a1dd-f103ad2ac7f2",
+      "seatNumber": 42,
+      "price": 46.73017640599856,
+      "showtime": "2025-05-05T08:25:09.294Z"
+    },
+    {
+      "movieId": "3c712f9b-4a22-44f7-b51a-be1f5c65451a",
+      "userId": "4566c03c-b6dd-4da0-86ba-db6ad27b3c72",
+      "seatNumber": 13,
+      "price": 40.15529758895465,
+      "showtime": "2025-03-10T04:16:50.318Z"
+    },
+    {
+      "movieId": "7b53f17a-fe60-4846-8924-e487e5273d3f",
+      "userId": "a6f65def-04e3-4f4f-b28c-05214ce081fc",
+      "seatNumber": 58,
+      "price": 11.291914251039461,
+      "showtime": "2025-04-05T02:58:32.071Z"
+    },
+    {
+      "movieId": "d100ce45-cde1-447a-b08d-36b5ac2cf5d1",
+      "userId": "893228bc-354b-44e5-b8cb-6e36e24aa4b8",
+      "seatNumber": 46,
+      "price": 22.821923104185494,
+      "showtime": "2025-04-07T07:36:00.997Z"
+    },
+    {
+      "movieId": "d53b7a82-5d9f-40fb-adac-a76188752b51",
+      "userId": "c2db16ca-6643-4990-9a2f-1a7d084affd2",
+      "seatNumber": 48,
+      "price": 40.480597855325435,
+      "showtime": "2025-04-27T06:56:25.500Z"
+    },
+    {
+      "movieId": "2b6e6940-faf9-4d86-93d3-a8667b1d5398",
+      "userId": "3653f8af-5c51-4a79-b6ba-f780c50092fc",
+      "seatNumber": 10,
+      "price": 28.572183118508757,
+      "showtime": "2025-04-20T01:28:15.756Z"
+    },
+    {
+      "movieId": "fbd9879d-b43a-4d13-be03-bb3443b6512a",
+      "userId": "124ede81-7cf2-4974-aa59-cbec81de5bac",
+      "seatNumber": 47,
+      "price": 35.16402756616722,
+      "showtime": "2025-03-18T19:29:02.009Z"
+    },
+    {
+      "movieId": "1d2e4435-92b7-4261-acd8-317fea9333fe",
+      "userId": "accaa851-ea80-44a6-af0e-38311810aa93",
+      "seatNumber": 38,
+      "price": 47.55305020412323,
+      "showtime": "2025-04-09T19:19:17.460Z"
+    },
+    {
+      "movieId": "6576e4f8-7106-4798-a33d-326a98d10bda",
+      "userId": "c49ab337-8360-4860-89c3-1b329c5e8f62",
+      "seatNumber": 23,
+      "price": 57.59646080111596,
+      "showtime": "2025-03-11T15:21:21.959Z"
+    },
+    {
+      "movieId": "8867d55f-217b-4004-8834-c3dfe67b7515",
+      "userId": "c72dbe3b-94da-4cd6-85c8-3e8961161a64",
+      "seatNumber": 48,
+      "price": 27.289824740722135,
+      "showtime": "2025-03-10T15:10:45.323Z"
+    },
+    {
+      "movieId": "30acd5d3-764c-4550-abb2-6c444803a156",
+      "userId": "9d491c99-37bb-47da-943a-5f2c148342c9",
+      "seatNumber": 30,
+      "price": 54.739205724588295,
+      "showtime": "2025-03-17T15:18:05.235Z"
+    },
+    {
+      "movieId": "d18ab93a-8806-405c-9c42-a88f578099dd",
+      "userId": "f76f2225-f93a-4f21-9456-c070d49fab37",
+      "seatNumber": 2,
+      "price": 38.48241592546905,
+      "showtime": "2025-04-26T05:33:49.101Z"
+    },
+    {
+      "movieId": "c44777a6-3ff7-45e7-bffa-474865279e70",
+      "userId": "c267e0bf-6dbd-4ecf-8604-c0ae4000b942",
+      "seatNumber": 24,
+      "price": 37.47312663256749,
+      "showtime": "2025-04-25T07:38:47.540Z"
+    },
+    {
+      "movieId": "1a89f087-0284-44d3-ac1a-20d9a5e24e2d",
+      "userId": "9d4c21ec-76ed-476a-80ac-eee20ea309b6",
+      "seatNumber": 60,
+      "price": 17.735607346650944,
+      "showtime": "2025-03-16T10:42:06.730Z"
+    },
+    {
+      "movieId": "748dcc16-5469-415c-9391-f43d6098e5a1",
+      "userId": "758e1e6d-bdbd-4b17-b6c7-f3cd8ae5541f",
+      "seatNumber": 4,
+      "price": 21.57214429823543,
+      "showtime": "2025-03-17T07:33:26.714Z"
+    },
+    {
+      "movieId": "22803a7d-7772-4503-af74-e7819419652a",
+      "userId": "c26551c8-4de5-4015-afd1-5c4f514cc077",
+      "seatNumber": 8,
+      "price": 22.341340543261772,
+      "showtime": "2025-04-11T05:49:36.394Z"
+    },
+    {
+      "movieId": "24a8f57d-fa66-4165-a895-4a18875ae146",
+      "userId": "bceeb605-2240-422a-8175-5cf4126a1b20",
+      "seatNumber": 45,
+      "price": 30.24002906214754,
+      "showtime": "2025-05-03T03:36:52.096Z"
+    },
+    {
+      "movieId": "8cd14feb-7c7c-4502-8c78-adf7f5c9cdd3",
+      "userId": "a16105c2-c2d4-497a-b233-652504e24439",
+      "seatNumber": 35,
+      "price": 23.91449346622693,
+      "showtime": "2025-04-23T18:35:34.255Z"
+    },
+    {
+      "movieId": "90c5054d-31a4-46c4-85d8-e95e9d3efb63",
+      "userId": "6146752f-5fba-41fa-9679-ac1b446b7474",
+      "seatNumber": 17,
+      "price": 13.118502871797753,
+      "showtime": "2025-04-21T06:40:27.089Z"
+    },
+    {
+      "movieId": "c4ccce73-67af-4cb8-9590-68a6a18d0892",
+      "userId": "2349c17e-0a2b-4388-813d-fafa9d2a83b9",
+      "seatNumber": 13,
+      "price": 27.429974433756744,
+      "showtime": "2025-05-02T13:23:51.174Z"
+    },
+    {
+      "movieId": "cd76d4fa-773d-4f8b-b823-1ff5417e20b6",
+      "userId": "2baef162-4265-4077-9873-914ce83c8a84",
+      "seatNumber": 32,
+      "price": 40.28598780957431,
+      "showtime": "2025-04-01T18:16:32.237Z"
+    },
+    {
+      "movieId": "f73fc19c-491c-444d-b42b-1a9cbf4aeed3",
+      "userId": "ae6ffe05-f1a6-4962-adfe-2c1c051940e9",
+      "seatNumber": 17,
+      "price": 18.376176971157285,
+      "showtime": "2025-03-24T10:56:40.134Z"
+    },
+    {
+      "movieId": "002c1856-2f23-42ea-ba93-8883034c500f",
+      "userId": "4a343c80-1ac0-459e-9f4a-b3aee1c0e427",
+      "seatNumber": 27,
+      "price": 28.82177021738542,
+      "showtime": "2025-04-09T10:03:45.170Z"
+    },
+    {
+      "movieId": "02055154-9c71-429f-8cc3-fc1d564fc033",
+      "userId": "1a3a7215-1c6c-4cf2-b9eb-5187726e4eeb",
+      "seatNumber": 48,
+      "price": 52.5862503418759,
+      "showtime": "2025-04-07T02:41:02.131Z"
+    },
+    {
+      "movieId": "40a9f5ea-d3cf-418d-ada6-d9fdcac61c97",
+      "userId": "686450a0-beec-4330-9429-657b83f8c33a",
+      "seatNumber": 29,
+      "price": 38.04418929797484,
+      "showtime": "2025-04-07T17:38:54.174Z"
+    },
+    {
+      "movieId": "11cc752b-89aa-4aae-8cda-bc3725e5ecd6",
+      "userId": "160edccc-738c-4126-922e-48db13b13307",
+      "seatNumber": 53,
+      "price": 44.70788506104141,
+      "showtime": "2025-03-20T08:06:49.803Z"
+    },
+    {
+      "movieId": "78e959c3-77da-42da-826f-40f4bab18cf5",
+      "userId": "53fd5c56-6d3e-4434-b288-c7df6deb177f",
+      "seatNumber": 52,
+      "price": 54.72632181562698,
+      "showtime": "2025-03-24T06:23:16.867Z"
+    },
+    {
+      "movieId": "4a233a02-efd3-4c1f-b242-f6c2685d8956",
+      "userId": "c34a8798-42e7-4d9a-8fcd-9512d9c83855",
+      "seatNumber": 11,
+      "price": 49.8998461060049,
+      "showtime": "2025-04-16T10:29:08.659Z"
+    },
+    {
+      "movieId": "9d1984dc-7349-4755-a5b1-db7c1219c354",
+      "userId": "f7ea8fb1-013e-4962-bdce-3555d39b8f11",
+      "seatNumber": 58,
+      "price": 58.477952290277486,
+      "showtime": "2025-03-29T21:23:52.794Z"
+    },
+    {
+      "movieId": "4fa3eaaa-99e2-4082-8fa1-c6ef6f428fbe",
+      "userId": "8f31f3bc-00b4-46f9-b044-61d498b160b6",
+      "seatNumber": 9,
+      "price": 42.66576807091332,
+      "showtime": "2025-04-02T17:47:10.946Z"
+    },
+    {
+      "movieId": "ed2ef812-e9cc-4c98-96fc-a260c6021c85",
+      "userId": "5d5fcd4f-109f-4292-9c5a-7c24d429d06b",
+      "seatNumber": 58,
+      "price": 23.49931003977859,
+      "showtime": "2025-04-23T20:00:57.957Z"
+    },
+    {
+      "movieId": "6f202fe5-5328-49eb-a055-67dc43f22c9e",
+      "userId": "bec3d1c3-9339-48de-957a-5595a380a0da",
+      "seatNumber": 17,
+      "price": 25.849855800746006,
+      "showtime": "2025-03-21T00:18:11.499Z"
+    },
+    {
+      "movieId": "e85e3763-1ae6-4d80-adc1-b804dba08f0d",
+      "userId": "b3a2337d-687c-45a3-bb8d-bce05cfe26d0",
+      "seatNumber": 1,
+      "price": 46.92850816731268,
+      "showtime": "2025-04-02T10:05:31.133Z"
+    },
+    {
+      "movieId": "04d31601-46ac-4f6b-9940-6baa47811d3d",
+      "userId": "b30aa2c1-3aeb-42fd-9179-923cc5163b0d",
+      "seatNumber": 54,
+      "price": 24.598501365725745,
+      "showtime": "2025-05-05T19:44:10.438Z"
+    },
+    {
+      "movieId": "4d17ae13-9342-4fcb-8bea-4349287ed307",
+      "userId": "9900470a-a443-4d37-8ce9-37cb382fb443",
+      "seatNumber": 35,
+      "price": 35.27973183888988,
+      "showtime": "2025-04-01T05:48:54.065Z"
+    },
+    {
+      "movieId": "4c08f6d1-690a-4300-bdcf-3dc8df833901",
+      "userId": "fab41c7c-86c2-4792-b330-142bfd03c72d",
+      "seatNumber": 57,
+      "price": 44.39667930997505,
+      "showtime": "2025-04-21T18:46:47.906Z"
+    },
+    {
+      "movieId": "c6d180f4-aa29-45cc-8863-ec22a5f9a5cd",
+      "userId": "830db5c8-bb05-4b12-945c-3d161a84dcd3",
+      "seatNumber": 5,
+      "price": 47.64906985435428,
+      "showtime": "2025-03-17T20:17:42.849Z"
+    },
+    {
+      "movieId": "49f0a928-9714-4c7d-9f0f-4d20ab92e163",
+      "userId": "4614f5d9-a093-49e8-ac82-5e451a5159f5",
+      "seatNumber": 3,
+      "price": 34.27057811764763,
+      "showtime": "2025-04-16T23:41:12.448Z"
+    },
+    {
+      "movieId": "7e117a44-d136-40c9-846d-16df809b64ef",
+      "userId": "8811e65b-69f7-45d1-aa51-36b30b1c8053",
+      "seatNumber": 38,
+      "price": 33.481115439366455,
+      "showtime": "2025-03-11T10:20:37.622Z"
+    },
+    {
+      "movieId": "20c4c4c2-0f5b-451b-9880-01eb817f7c64",
+      "userId": "7c8b74d3-fddb-4518-bed9-e04376e2a0de",
+      "seatNumber": 1,
+      "price": 30.88276051835576,
+      "showtime": "2025-05-04T23:30:06.659Z"
+    },
+    {
+      "movieId": "b7233fc8-c955-4e1f-997f-421f61202da3",
+      "userId": "8e922827-56d0-4a4f-9793-11ac5e6afd63",
+      "seatNumber": 37,
+      "price": 5.092221631850925,
+      "showtime": "2025-04-03T03:07:15.794Z"
+    },
+    {
+      "movieId": "db83d167-f97a-4d78-b508-6cc2c5b1d52b",
+      "userId": "22600b6e-6b0b-4c8b-a399-c972551bb96d",
+      "seatNumber": 36,
+      "price": 5.145652414835954,
+      "showtime": "2025-04-24T22:20:51.888Z"
+    },
+    {
+      "movieId": "4d722ea6-b8d2-4b71-8d36-23823a397cab",
+      "userId": "648a029b-7ab3-4a4a-a127-c15ec6b9ec2c",
+      "seatNumber": 10,
+      "price": 26.994831898144096,
+      "showtime": "2025-04-25T10:16:26.527Z"
+    },
+    {
+      "movieId": "ab27771a-1755-4294-a125-73708c34c6f4",
+      "userId": "34b0b518-e809-4fff-8728-3b279c670233",
+      "seatNumber": 53,
+      "price": 27.918767773799505,
+      "showtime": "2025-03-14T04:43:26.213Z"
+    },
+    {
+      "movieId": "17363d42-573d-4680-8ac8-2a1d724ddc5d",
+      "userId": "794627c1-b98f-4ae9-ac97-e447107a4dd6",
+      "seatNumber": 4,
+      "price": 16.19390569929401,
+      "showtime": "2025-03-31T05:26:07.804Z"
+    },
+    {
+      "movieId": "75f232dd-b8d7-476e-9648-5e791a499a4a",
+      "userId": "44eb9c3c-f42f-476e-be62-57a69eab8fbf",
+      "seatNumber": 48,
+      "price": 1.2097135062857647,
+      "showtime": "2025-03-09T22:54:15.329Z"
+    },
+    {
+      "movieId": "a477402c-359f-48e9-a395-d1442baafa9c",
+      "userId": "fa4ccb52-c65d-474c-8c61-e1a6a1566d18",
+      "seatNumber": 55,
+      "price": 21.433431985846553,
+      "showtime": "2025-03-30T06:25:00.078Z"
+    },
+    {
+      "movieId": "031dce1f-c518-4f7e-bcd8-89cd204f4cf5",
+      "userId": "d257370b-2dee-4207-bcc4-1e9c937cd1f4",
+      "seatNumber": 40,
+      "price": 48.69096681911502,
+      "showtime": "2025-03-23T12:39:10.031Z"
+    },
+    {
+      "movieId": "60a6f85a-4134-484a-ab46-24e246299c2a",
+      "userId": "8ea11dcc-1125-4dec-b0dd-d7717882f10d",
+      "seatNumber": 3,
+      "price": 3.0457479071327693,
+      "showtime": "2025-03-16T00:13:07.127Z"
+    },
+    {
+      "movieId": "001e00c2-c6a6-4d37-9b49-bdd3c39980cb",
+      "userId": "3d33fc9b-414a-43f0-85c1-ae4aca70e74d",
+      "seatNumber": 26,
+      "price": 31.823922079984424,
+      "showtime": "2025-03-10T03:36:53.571Z"
+    }
+  ]
+}
