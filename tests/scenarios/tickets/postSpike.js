@@ -1,12 +1,19 @@
 import { sleep } from 'k6';
-import { BaseChecks, BaseRest, ENDPOINTS, testConfig, moviesData } from '../../../support/base/baseTest.js';
+import { SharedArray } from 'k6/data';
+import { randomItem } from 'https://jslib.k6.io/k6-utils/1.2.0/index.js';
+import { BaseChecks, BaseRest, ENDPOINTS, testConfig } from '../../../support/base/baseTest.js';
 import { htmlReport } from 'https://raw.githubusercontent.com/benc-uk/k6-reporter/main/dist/bundle.js';
 
 const base_uri = testConfig.environment.hml.url;
 const baseRest = new BaseRest(base_uri);
 const baseChecks = new BaseChecks();
 
-export const options = testConfig.options.pico;
+// export const options = testConfig.options.pico;
+
+const data = new SharedArray('Tickets', function () {
+    const jsonData = JSON.parse(open('../../../data/dynamic/tickets.json'));
+    return jsonData.tickets;
+});
 
 // export function handleSummary(data) {
 //     return {
@@ -14,28 +21,20 @@ export const options = testConfig.options.pico;
 //     };
 // }  
 
-export default function () {
-    const movies = moviesData();
+export default () => {
+ 
+    let payloadTicket = randomItem(data);
+    console.log('Enviando requisição POST para Ticket', payloadTicket);
+ 
+    const postRes = baseRest.post(ENDPOINTS.TICKETS_ENDPOINT, payloadTicket);
+    console.log(postRes.status);
 
-    const postRes = baseRest.post(ENDPOINTS.MOVIES_ENDPOINT, movies);
-
+    // Validações
     baseChecks.checkStatusCode(postRes, 201);
-    baseChecks.checkResponseTime(postRes, 200);
-    // baseChecks.checkResponseNotEmpty(postRes);
+    baseChecks.checkResponseNotEmpty(postRes);
+    baseChecks.checkResponseSize(postRes, 5000); 
+    baseChecks.checkResponseTime(postRes, 300);
 
     sleep(1);
-}
+};
 
-export function teardown() {
-    // Requisição GET
-    const getMovies = baseRest.get(ENDPOINTS.MOVIES_ENDPOINT);
-    baseChecks.checkStatusCode(getMovies, 200);
-
-    const movies = getMovies.json();
-    movies.forEach(movie => {
-        const movieId = movie._id;
-
-        const res = baseRest.del(ENDPOINTS.MOVIES_ENDPOINT + `/${movieId}`);
-        baseChecks.checkStatusCode(res, 200);
-    });
-}

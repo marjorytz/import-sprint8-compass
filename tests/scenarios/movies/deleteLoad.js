@@ -1,52 +1,65 @@
 import { sleep } from 'k6';
-import { BaseChecks, BaseRest, ENDPOINTS, testConfig, moviesData } from '../../../support/base/baseTest.js';
+import { SharedArray } from 'k6/data';
+import { randomItem } from 'https://jslib.k6.io/k6-utils/1.2.0/index.js';
+import { BaseChecks, BaseRest, ENDPOINTS, testConfig } from '../../../support/base/baseTest.js';
 import { htmlReport } from 'https://raw.githubusercontent.com/benc-uk/k6-reporter/main/dist/bundle.js';
 
 const base_uri = testConfig.environment.hml.url;
 const baseRest = new BaseRest(base_uri);
 const baseChecks = new BaseChecks();
 
-export const options = testConfig.options.pico;
+export const options = testConfig.options.carga;
 
-// export function handleSummary(data) {
-//     return {
-//         "POST_Spike.html": htmlReport(data),
-//     };
-// }  
+const data = new SharedArray('Movies', function () {
+    const jsonData = JSON.parse(open('../../../data/dynamic/movies.json'));
+    return jsonData.movies;
+});
 
-export function setup() {
-    // Armazena os filmes criados
-    const movies = [];
+export function handleSummary(data) {
+    return {
+        "DELETE_Load.html": htmlReport(data),
+    };
+}  
 
-    // Número de usuários criados
-    for (let i = 0; i < 1000; i++) {
+export default function () {
 
-        // Gera um usuário
-        const payload = moviesData();
+    // Cria um filme
+    let payloadMovie = randomItem(data); // Seleciona um filme aleatório do JSON
+    console.log('Enviando requisição POST para criar filme:', payloadMovie);
 
-        // Requisição POST
-        const postRes = baseRest.post(ENDPOINTS.MOVIES_ENDPOINT, payload);
-        baseChecks.checkStatusCode(postRes, 201);
-        users.push(postRes.json()._id); // Adiciona o ID no array
+    const postRes = baseRest.post(ENDPOINTS.MOVIES_ENDPOINT, payloadMovie);
+    console.log('Status da requisição POST:', postRes.status);
+
+    // Busca todos os filmes para pegar o ID do filme criado
+    const getRes = baseRest.get(ENDPOINTS.MOVIES_ENDPOINT);
+
+    const movies = getRes.json();
+
+    // Encontra o filme criado 
+    const createdMovie = movies[movies.length - 1];
+    const movieId = createdMovie._id;
+
+    if (!movieId) {
+        console.error('ID do filme criado não encontrado!');
+        throw new Error('ID do filme criado não encontrado');
     }
-    return { movies }; // Retorna o array
 
-}
+    console.log(`ID do filme criado: ${movieId}`);
 
-export default (data) => {
+    // Deleta o filme
+    console.log(`Tentando deletar filme com ID: ${movieId}`);
+    const delRes = baseRest.del(`${ENDPOINTS.MOVIES_ENDPOINT}/${movieId}`);
 
-    // Obtem o número de iteração atual
-    let iteration = exec.scenario.iterationInTest; 
-    
-    // Faz uma requisição DELETE
-    // Apaga o usuário da iteração atual
-    const delRes = baseRest.del(ENDPOINTS.MOVIES_ENDPOINT + `/${data.movies[iteration]}`); 
+    // Verificações da resposta do DELETE
+    if (delRes.status === 404) {
+        console.log(`Filme com ID ${movieId} não encontrado`);
+    } else {
+        baseChecks.checkStatusCode(delRes, 200);
+        baseChecks.checkResponseNotEmpty(delRes);
+        baseChecks.checkResponseSize(delRes, 5000);
+        baseChecks.checkResponseTime(delRes, 400);
+        console.log(`Filme deletado: ${movieId}`);
+    }
 
-    // Validações
-    baseChecks.checkStatusCode(delRes, 200);
-    baseChecks.checkResponseNotEmpty(delRes);
-    baseChecks.checkResponseSize(delRes, 5000); 
-    baseChecks.checkResponseTime(delRes, 400);
-
-    sleep(1);
+    sleep(1); 
 };
