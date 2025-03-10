@@ -22,18 +22,31 @@ export function handleSummary(data) {
 }
 
 export default () => {
- 
-    let payloadTicket = randomItem(data);
-    console.log('Enviando requisição POST para Ticket', payloadTicket);
- 
-    const postRes = baseRest.post(ENDPOINTS.TICKETS_ENDPOINT, payloadTicket);
+
+    let payloadMovie = randomItem(data);
+    //console.log('Enviando requisição POST para Movie', payloadMovie);
+
+    const postRes = baseRest.post(ENDPOINTS.MOVIES_ENDPOINT, payloadMovie);
     console.log(postRes.status);
 
     // Validações
     baseChecks.checkStatusCode(postRes, 201);
     baseChecks.checkResponseNotEmpty(postRes);
-    baseChecks.checkResponseSize(postRes, 5000); 
-    baseChecks.checkResponseTime(postRes, 300);
+    baseChecks.checkResponseSize(postRes, 5000);
+    baseChecks.checkResponseTime(postRes, 100);
 
     sleep(1);
 };
+
+export function teardown() {
+
+    const getMovies = baseRest.get(ENDPOINTS.MOVIES_ENDPOINT);
+    baseChecks.checkStatusCode(getMovies, 200);
+
+    const movies = getMovies.json();
+    movies.forEach(movie => {
+        const movieId = movie._id;
+        const delRes = baseRest.del(ENDPOINTS.MOVIES_ENDPOINT + `/${movieId}`);
+        baseChecks.checkStatusCode(delRes, 200);
+    });
+}

@@ -6,13 +6,13 @@ const base_uri = testConfig.environment.hml.url;
 const baseRest = new BaseRest(base_uri);
 const baseChecks = new BaseChecks();
 
-//export const options = testConfig.options.fumaca;
+export const options = testConfig.options.estresse;
 
-// export function handleSummary(data) {
-//     return {
-//         "GET_ID_Smoke.html": htmlReport(data),
-//     };
-// } 
+export function handleSummary(data) {
+    return {
+        "GET_ID_Stress.html": htmlReport(data),
+    };
+} 
 
 export function setup() {
 
@@ -27,10 +27,10 @@ export function setup() {
 }
 
 export default (data) => {
-    console.log('Função Default');
+    //console.log('Função Default');
 
     for (let movieId of data.createdMovieIds ) {
-        console.log('Entrando no FOR para mostrar os filmes');
+        //console.log('Entrando no FOR para mostrar os filmes');
 
         const getIdRes = baseRest.get(`${ENDPOINTS.MOVIES_ENDPOINT}/${movieId}`);
 

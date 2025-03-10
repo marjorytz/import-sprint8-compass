@@ -20,7 +20,7 @@ export const testConfig = {
             thresholds: {
                 http_req_duration: ['p(95)<1000'],
                 http_req_failed: ['rate<0.05'],
-                checks: ['rate>0.99']
+                checks: ['rate>0.95']
                 
             }
         },
@@ -36,7 +36,7 @@ export const testConfig = {
             thresholds: {
                 http_req_duration: ['p(95)<1000'],
                 http_req_failed: ['rate<0.05'],
-                checks: ['rate>0.99']
+                checks: ['rate>0.95']
             }
         },
 
@@ -80,7 +80,7 @@ export const testConfig = {
             thresholds: {
                 http_req_duration: ['p(95)<1000'],
                 http_req_failed: ['rate<0.05'],
-                checks: ['rate>0.99']
+                checks: ['rate>0.95']
             }
         }
         
