@@ -8,18 +8,18 @@ const base_uri = testConfig.environment.hml.url;
 const baseRest = new BaseRest(base_uri);
 const baseChecks = new BaseChecks();
 
-// export const options = testConfig.options.pico;
+export const options = testConfig.options.pico;
 
 const data = new SharedArray('Tickets', function () {
     const jsonData = JSON.parse(open('../../../data/dynamic/tickets.json'));
     return jsonData.tickets;
 });
 
-// export function handleSummary(data) {
-//     return {
-//         "POST_Spike.html": htmlReport(data),
-//     };
-// }  
+export function handleSummary(data) {
+    return {
+        "POST_Spike.html": htmlReport(data),
+    };
+}  
 
 export default () => {
  
